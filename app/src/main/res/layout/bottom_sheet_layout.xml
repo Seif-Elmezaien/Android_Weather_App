@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomSheet"
+    android:backgroundTint="#3E2D8F"
+    android:background="@drawable/bottomsheet"
+    android:layout_width="match_parent"
+    android:layout_height="400dp"
+    app:layout_constraintBottom_toBottomOf="@+id/rvFav"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="Select city"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="30dp"
+        android:textSize="22dp"/>
+
+    <EditText
+        android:id="@+id/etSearchBar"
+        android:layout_width="370dp"
+        android:layout_height="40dp"
+        android:background="@drawable/search_shape"
+        android:drawableEnd="@drawable/magnifyingglass"
+        android:paddingRight="20dp"
+        android:textColorHint="#8c87ac"
+        android:textColor="@color/white"
+        android:hint="   Search for a city"
+        android:layout_marginLeft="30dp"
+        android:paddingLeft="10dp"
+        android:layout_marginTop="70dp"
+        android:textSize="17dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSearch"
+        android:layout_width="match_parent"
+        android:layout_height="226dp"
+        android:layout_marginTop="110dp"/>
+
+</FrameLayout>
